@@ -1,0 +1,257 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Poppins", sans-serif;
+}
+
+body {
+  background-color: #020617;
+  color: #e5e7eb;
+}
+
+/* HERO */
+.hero {
+  min-height: 100vh;
+  background: linear-gradient(
+    rgba(2,6,23,0.85),
+    rgba(2,6,23,0.85)
+  ),
+  url("https://images.unsplash.com/photo-1518770660439-4636190af475");
+  background-size: cover;
+  background-position: center;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.hero-content {
+  text-align: center;
+}
+
+.hero h1 {
+  font-size: 3.5rem;
+  color: #38bdf8;
+}
+
+.hero p {
+  font-size: 1.3rem;
+  margin: 15px 0 30px;
+}
+
+.btn-whatsapp {
+  display: inline-block;
+  background: linear-gradient(135deg, #22c55e, #16a34a);
+  color: #022c22;
+  padding: 16px 36px;
+  border-radius: 50px;
+  font-weight: 700;
+  text-decoration: none;
+  box-shadow: 0 10px 25px rgba(34,197,94,0.4);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.btn-whatsapp:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 15px 35px rgba(34,197,94,0.6);
+}
+
+
+/* SOBRE */
+.sobre {
+  background: linear-gradient(135deg, #1e293b, #0f172a);
+  padding: 80px 20px;
+  display: flex;
+  justify-content: center;
+}
+
+.sobre-card {
+  background: #020617;
+  max-width: 800px;
+  width: 100%;
+  border-radius: 20px;
+  overflow: hidden;
+  box-shadow: 0 20px 40px rgba(0,0,0,0.4);
+}
+
+.sobre-toggle {
+  width: 100%;
+  background: none;
+  border: none;
+  color: #38bdf8;
+  font-size: 1.6rem;
+  padding: 25px 30px;
+  cursor: pointer;
+  display: flex;
+  justify-content: space-between;
+}
+
+.sobre-conteudo {
+  max-height: 0;
+  overflow: hidden;
+  padding: 0 30px;
+  transition: all 0.5s ease;
+}
+
+.sobre-card.ativo .sobre-conteudo {
+  max-height: 500px;
+  padding: 20px 30px 30px;
+}
+
+.sobre-card.ativo .icone {
+  transform: rotate(45deg);
+}
+
+/* OBJETIVO */
+.objetivo {
+  background: linear-gradient(135deg, #020617, #0f172a);
+  padding: 80px 20px;
+  display: flex;
+  justify-content: center;
+}
+
+.objetivo-card {
+  background: #020617;
+  color: #e5e7eb;
+  max-width: 800px;
+  width: 100%;
+  border-radius: 20px;
+  box-shadow: 0 20px 40px rgba(0,0,0,0.4);
+  overflow: hidden;
+}
+
+/* Botão */
+.objetivo-toggle {
+  width: 100%;
+  background: none;
+  border: none;
+  color: #22c55e;
+  font-size: 1.6rem;
+  font-weight: bold;
+  padding: 25px 30px;
+  cursor: pointer;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+/* Conteúdo escondido */
+.objetivo-conteudo {
+  max-height: 0;
+  overflow: hidden;
+  padding: 0 30px;
+  transition: max-height 0.5s ease, padding 0.3s ease;
+}
+
+/* Quando abre */
+.objetivo-card.ativo .objetivo-conteudo {
+  max-height: 400px;
+  padding: 20px 30px 30px;
+}
+
+.objetivo-card.ativo .icone {
+  transform: rotate(45deg);
+}
+
+/* PROJETOS */
+.projetos {
+  padding: 80px 40px;
+  background: linear-gradient(135deg, #0ea5e9, #0369a1);
+}
+
+.projetos h2 {
+  text-align: center;
+  font-size: 2.5rem;
+  margin-bottom: 50px;
+}
+
+.cards {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 30px;
+}
+
+.card {
+  background: #020617;
+  border-radius: 20px;
+  overflow: hidden;
+  padding-bottom: 20px;
+}
+
+.card img {
+  width: 100%;
+  height: 180px;
+  object-fit: cover;
+}
+
+.card h3 {
+  padding: 15px;
+}
+
+.card p {
+  padding: 0 15px;
+  font-size: 0.95rem;
+}
+
+.card span {
+  display: block;
+  padding: 10px 15px;
+  color: #38bdf8;
+}
+
+.card a {
+  margin-left: 15px;
+  text-decoration: none;
+  color: #22c55e;
+}
+
+/* HABILIDADES */
+.habilidades {
+  padding: 80px 20px;
+  text-align: center;
+}
+
+.badges img {
+  width: 60px;
+  margin: 15px;
+}
+
+.card img {
+  background: radial-gradient(circle, #0ea5e9, #020617);
+  padding: 20px;
+  object-fit: contain;
+}
+
+.btn-whatsapp {
+  display: inline-flex;
+  align-items: center;
+  gap: 12px;
+
+  background: linear-gradient(135deg, #25d366, #128c7e);
+  color: #ffffff;
+
+  padding: 16px 36px;
+  border-radius: 50px;
+
+  font-size: 1.1rem;
+  font-weight: 600;
+  text-decoration: none;
+
+  box-shadow: 0 12px 30px rgba(37, 211, 102, 0.45);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.btn-whatsapp i {
+  font-size: 1.5rem;
+}
+
+.btn-whatsapp:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 18px 40px rgba(37, 211, 102, 0.65);
+}
+
+
+.objetivo-card.ativo .objetivo-conteudo {
+  max-height: 400px;
+  padding: 20px 30px 30px;
+}

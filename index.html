@@ -1,0 +1,196 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Portfólio | Luan Mendonça</title>
+<link
+  rel="stylesheet"
+  href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css"
+/>
+
+  <link rel="stylesheet" href="style.css" />
+
+  <!-- Fonte -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+</head>
+
+<body>
+
+  <!-- HEADER / THUMBNAIL -->
+  <header class="hero">
+    <div class="hero-content">
+      <h1>Luan Mendonça</h1>
+      <p>Desenvolvedor Front-End em formação</p>
+        <a
+  class="btn-whatsapp"
+  href="https://wa.me/5515991466402?text=Olá,%20vi%20seu%20portfólio%20e%20gostaria%20de%20conversar!"
+  target="_blank"
+  rel="noopener noreferrer"
+>
+  <i class="fa-brands fa-whatsapp"></i>
+  Fale comigo no WhatsApp
+</a>
+
+      </a>
+    </div>
+  </header>
+
+  <div class="objetivo-card">
+  <button class="objetivo-toggle">
+    <span>Objetivo</span>
+    <span class="icone">+</span>
+  </button>
+
+  <div class="objetivo-conteudo">
+    <p>  Entrar para indústrias automotivas como Toyota e Volvo, e futuramente
+        ter a possibilidade de me tornar um empresário ou atuar em áreas
+        relacionadas ao setor automotivo.</p>
+  </div>
+</div>
+
+
+    <div class="objetivo-conteudo">
+      <p>
+      
+      </p>
+    </div>
+  </div>
+</section>
+  
+  <section class="sobre">
+    <div class="sobre-card">
+      <button class="sobre-toggle">
+        <span>Quem sou eu</span>
+        <span class="icone">+</span>
+      </button>
+
+      <div class="sobre-conteudo">
+        <p>
+          Eu sou um estudante de 17 anos. Meus hobbies são pedalar de bicicleta,
+          dirigir carro, brincar com meus cachorros e jogar no meu videogame.
+          Gosto muito de aprender cada vez mais sobre carros e automóveis em geral,
+          pois desde criança tenho paixão por carros, já que meu pai sempre
+          compartilhava seus conhecimentos comigo. Desde então, evoluí muito
+          no meu conhecimento sobre automóveis.
+        </p>
+      </div>
+    </div>
+  </section>
+
+ <section class="projetos">
+  <h2>Projetos</h2>
+
+  <div class="cards">
+
+    <!-- PROJETO 1: Kanban (Canva) -->
+    <div class="card">
+      <img src="https://www.clipartmax.com/png/middle/6-62733_kanban-board-kanban-board.png" alt="Kanban Board">
+      <h3>Kanban – Visão de Projetos</h3>
+      <p>Projeto mostrando uso de quadro Kanban para organização e etapas de tarefas.</p>
+      <span>Canva • Organização</span>
+      <a
+        href="https://www.canva.com/design/DAG4aBFDOoM/ukf3CAko26J4Q_R_dyEmtw/view"
+        target="_blank"
+      >
+        Ver Projeto (Canva)
+      </a>
+    </div>
+
+    <!-- PROJETO 2: Setembro Amarelo (GitHub) -->
+    <div class="card">
+      <img src="https://pikwizard.com/pw/medium/e738ac1b47c00ad6e1da0ba37c5916f0.png" alt="Laço Setembro Amarelo">
+      <h3>Website Setembro Amarelo</h3>
+      <p>Site informativo com foco em conscientização sobre saúde mental e prevenção.</p>
+      <span>HTML • CSS • JavaScript</span>
+      <a
+        href="https://github.com/Luan10112008/Setembro_Amarelo"
+        target="_blank"
+      >
+        Ver Projeto (GitHub)
+      </a>
+    </div>
+
+    <!-- PROJETO 3: CSS Flexbox & Grid -->
+    <div class="card">
+      <img src="https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/25.png" alt="Pokémon CSS">
+      <h3>CSS Flexbox & Grid – Pokémon</h3>
+      <p>Exercícios práticos usando Flexbox e Grid com temática Pokémon.</p>
+      <span>HTML • CSS</span>
+      <a
+        href="https://github.com/Luan10112008/css-Pokemon.git"
+        target="_blank"
+      >
+        Ver Projeto (GitHub)
+      </a>
+    </div>
+
+  </div>
+</section>
+
+
+  <!-- HABILIDADES -->
+  <section class="habilidades">
+    <h2>Habilidades</h2>
+
+    <div class="badges">
+      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/html5/html5-original.svg">
+      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/css3/css3-original.svg">
+      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg">
+      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/git/git-original.svg">
+    </div>
+  </section>
+
+ <script>
+  document.addEventListener("DOMContentLoaded", () => {
+
+    // SOBRE MIM
+    const sobreCard = document.querySelector(".sobre-card");
+    const sobreBotao = document.querySelector(".sobre-toggle");
+
+    if (sobreCard && sobreBotao) {
+      sobreBotao.addEventListener("click", () => {
+        sobreCard.classList.toggle("ativo");
+      });
+    }
+
+    // OBJETIVO
+    const objetivoCard = document.querySelector(".objetivo-card");
+    const objetivoBotao = document.querySelector(".objetivo-toggle");
+
+    if (objetivoCard && objetivoBotao) {
+      objetivoBotao.addEventListener("click", () => {
+        objetivoCard.classList.toggle("ativo");
+      });
+    }
+
+  });
+</script>
+
+
+</body>
+</html>
+
+<div class="socials">
+
+  <!-- WhatsApp (se já existir, mantém) -->
+  <a href="https://wa.me/5515991466402?text=Olá,%20vi%20seu%20portfólio%20e%20gostaria%20de%20conversar!"
+     target="_blank">
+    <i class="fab fa-whatsapp"></i>
+  </a>
+
+  <!-- LinkedIn -->
+  <a href="https://www.linkedin.com/in/luan-m-7665483a9/"
+     target="_blank">
+    <i class="fab fa-linkedin"></i>
+  </a>
+
+  <!-- Instagram -->
+  <a href="https://www.instagram.com/lzxm_08/"
+     target="_blank">
+    <i class="fab fa-instagram"></i>
+  </a>
+
+</div>
